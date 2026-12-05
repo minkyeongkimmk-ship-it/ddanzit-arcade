@@ -369,7 +369,105 @@ main{background:#262b44!important}
 .dd-result *,.dd-result-head,.dd-game,.dd-details,.dd-note,.dd-receipt h3,.dd-btn{font-family:"DungGeunMo",monospace!important}
 #result,#runResult,#bedResult,#snackResult,#altResult,#telResult{flex:none!important;height:auto!important;min-height:0!important}
 #telWrap #telResult{background:transparent!important}
-</style><main><section id="boot" class="window"><div class="bar">딴짓근무부.exe · 사내 복지 시스템</div><div class="pixelhero"><strong>딴짓근무부</strong><small>DDANZIT ARCADE</small><span>오늘도 출근하시느라 고생하셨습니다.</span></div><div id="badge" role="button" tabindex="0" aria-label="사원증을 단말기에 찍어 입장"><canvas class="badge-art" data-logo="badge" width="24" height="24"></canvas><b>이 사원증으로 입장</b></div><div id="reader"><i></i><b></b><span>CARD READER</span></div><button id="bootStart" style="display:none" aria-hidden="true">출근</button><button id="bootMute" style="width:100%;margin-top:8px">무음으로 입장</button><p class="small" id="audioStatus" style="text-align:center">PRESS START</p><div class="credits" style="text-align:center;display:grid;gap:3px;margin-top:8px;font-size:12px;line-height:1.5;color:#e8f4f8"><span>© 2026 @MAJI CREATIVE</span><span style="font-size:10px;opacity:.85">Font: Neo둥근모 (NeoDunggeunmo Project) · SIL Open Font License 1.1</span><a href="https://github.com/neodgm/neodgm" target="_blank" rel="noopener" style="font-size:10px;color:#e8f4f8;opacity:.85">글꼴 출처 · github.com/neodgm/neodgm</a></div><div id="door" aria-hidden="true"><i></i><i></i></div></section><div id=home class=window><div class=bar><span>▣ 딴짓근무부 ARCADE</span><span>v0.0.16</span></div><div class="pixelhero"><canvas class="badge-art sm" data-logo="badge" width="24" height="24"></canvas><strong>딴짓근무부</strong><small>DDANZIT ARCADE</small><span>회사는 진지하게, 게임은 하찮게.</span></div><div class=notice>📢 금일의 공지사항<br>업무에 지장이 없도록 업무 중에는 이용하지 마십시오.</div><p style="font-weight:bold;margin:8px">■ SELECT GAME</p><div class=menu><button id="receiptStart"><b class=tile><canvas class=pix data-icon="receipt" width="16" height="16"></canvas></b><span>영수증 파쇄기<small>쌓인 스트레스를 갈아버리자</small><em class=ctl>PC ↓ 또는 S · 스페이스 / 모바일 아래로 밀기</em></span></button><button id="approvalStart"><b class=tile><canvas class=pix data-icon="memo" width="16" height="16"></canvas></b><span>결재 폭주<small>45초 고속 서바이벌</small><em class=ctl>PC ← → 또는 A D / 모바일 좌우 탭</em></span></button><button id="start"><b class=tile><canvas class=pix data-icon="cloud" width="16" height="16"></canvas></b><span>방귀 참기 챌린지<small>사회적 체면 유지 훈련 · 30초</small><em class=ctl>PC 스페이스 길게 누르기 / 모바일 길게 누르기</em></span></button><button id="runStart"><b class=tile><canvas class=pix data-icon="door" width="16" height="16"></canvas></b><span>칼퇴 대작전<small>정시퇴근 실전 훈련 · 30초</small><em class=ctl>PC ← → / 모바일 좌우 탭·드래그</em></span></button><button id="bedStart"><b class=tile><canvas class=pix data-icon="bed" width="16" height="16"></canvas></b><span>이불 밖은 위험해<small>수면권 사수 훈련 · 30초</small><em class=ctl>PC 목표 클릭 · Enter / 모바일 탭</em></span></button><button id="snackStart"><b class=tile><canvas class=pix data-icon="onigiri" width="16" height="16"></canvas></b><span>은밀한 사내 먹방<small>부장님 몰래 30초 간식 작전</small><em class=ctl>PC 마우스 길게 누르기 / 모바일 길게 누르기</em></span></button><button id="altStart"><b class=tile><canvas class=pix data-icon="alt" width="16" height="16"></canvas></b><span>Alt+Tab의 달인<small>부장님 몰래 창 전환 · 30초</small><em class=ctl>PC 스페이스 / 모바일 버튼 탭</em></span></button><button id="telStart"><b class=tile><canvas class=pix data-icon="tel" width="16" height="16"></canvas></b><span>전화는 네가 받아<small>담당 전화만 받고 나머지는 넘기기 · 30초</small><em class=ctl>PC 1·2·3 선택, Q 받기, W 넘기기 / 모바일 버튼 탭</em></span></button></div><p class=small id=best></p><button id=sound>🔊 사운드 ON</button></div><section id=game class=hidden><div class="bar topbar"><button class="topnav" onclick="document.getElementById('quit').click()">◀ 게임목록</button><span>사회적 체면 유지 훈련 · 5F → 1F <button class="topnav" onclick="document.getElementById('pause').click()">Ⅱ 멈춤</button></span></div><div class="dd-hud"><div class="dd-hud-box"><div class="dd-hud-l">점수</div><div class="dd-hud-v" id="score">0</div></div><div class="dd-hud-box dd-timer"><div class="dd-hud-l">남은 시간</div><div class="dd-hud-v" id="time">30.0</div></div><div class="dd-hud-box"><div class="dd-hud-l">콤보</div><div class="dd-hud-v" id="combo">0</div></div></div><div class=scene><div class=lift-light></div><div class=lift-panel aria-hidden=true><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class=lift-rail></div><div class=floor id=floor>5F</div><div id=bubble class=bubble>잠깐... 배가...</div><div class=people><img class="person side" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABRUlEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvhfQ4aDbMNuPPmB4RMWbArDtTkxxFZe/U6WpTQPIqw+INe12MDA+AAGVrTEETQgomYRXnma+4CgBQYJsxgMEmYRFMMFMILoxpMfDAwMDAwXFqQRZcCKlji8ltE3kmG5kJplEd5UxMCAPaiIDT6iLICBLct2ofB9otyoawGxBqIDjHAjJ/yRAVGlKQMDA0NGRS0KvyjCDIXft+IUCn9GRzNWc+hb4TAwMDB8PTb9PwMDA8OMG+IYilde42ZgYGBgCNf6iiGXofGSgYGBgYHbKhPFzIEviwa9BRipCFZwoaciQgBXgYczmS5fug6nYcvPE28xhgWwjGIiq42S4T4+voqijl9WG6s+dDD0I5lqbVMGBuzBRJIPbt86z4grrAcMAACms1t4rVUFGAAAAABJRU5ErkJggg=="><img id=player class=person src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABQElEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvg/UesP2YbNv8aC4RMWbArlZEUxxB49fk2WpTQPIqw+INe12MDA+AAG8suyCBowsWsaXnma+4CgBQYJsxgMEmYRFMMFMIJo/jWI0IUFaUQZkF+Whdcy+kYyLBdSsyzCm4oYGLAHFbHBR5QFMLBl2S4Uvk+UG3UtINZAdIARbuSEPzIgqjRlYGBguHVmIaoAixAq/887FK6aSTxWc+hb4TAwMDB8PTb9PwMDAwOXjjWGYvOm5wwMDAwMJ+skMeS+XTnKwMDAwMBtlYli5sCXRYPeAoxUBCu4bp3BjAN8AFeBhzOZmgZ24TTMNJB4izEsgGUUE1ltlAz38fFVFHX8stpY9aGDoR/JVGubMjBgDyaSfHD71nlGXGE9YAAAYZ9X53GvbNkAAAAASUVORK5CYII="><img class="person side" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABSklEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvhfRFiIbMPevH2H4RMWbAqzTTBDaOoZrCFAENA8iLD6gFzXYgMD4wMY2NMbQtAAl+I1eOVp7gOCFhgkzGIwSJhFUIxoC968fcfw5u07ooKHgQESjDA9RFlAbYASybBcSM2yCG8qYmBgYLiwII0oMVyAoAUwsGXZLhS+T5QbdS0g1kB0gBFu5IQ/MiCqNGVgYGBImBCFwq9yiEThtx1YjsJfULAMqzn0rXAYGBgYvh6b/p+BgYFhwocvGIo37tNjYGBgYPB3uoQhVyDAw8DAwMDAbZWJYubAl0WD3gKMVAQrJdFTESGAq3TFmUzX917EIgoRW3+eeIsxLIBlFBNZbZQM9/HxVRR1/LLaWPWhg6EfyVRrmzIwYA8mknxw+9Z5RlxhPWAAAGInYlSgFkb2AAAAAElFTkSuQmCC"></div><div class=cloud id=cloud><i style="left:0px;top:0px;animation-delay:-0.0s"></i><i style="left:8px;top:7px;animation-delay:-0.13s"></i><i style="left:16px;top:14px;animation-delay:-0.26s"></i><i style="left:24px;top:0px;animation-delay:-0.39s"></i><i style="left:32px;top:7px;animation-delay:-0.52s"></i><i style="left:40px;top:14px;animation-delay:-0.65s"></i></div><div id=flash class=flash></div></div><div class=control><div class=label><span>방귀 압력</span><span id=pressureText>45%</span></div><div class=meter><div class=fill id=pressure></div></div><button class=hold id=hold>꾹 눌러 방출하기</button><div class=actions><button id=pause>Ⅱ 잠시 멈춤</button><button id=quit>퇴근하기</button></div><div class=small>사람들의 행동을 살피고 소음이 날 때 방출하세요.</div></div></section><div id="altWrap">
+</style><main><section id="boot" class="window"><div class="bar">딴짓근무부.exe · 사내 복지 시스템</div><div class="pixelhero"><strong>딴짓근무부</strong><small>DDANZIT ARCADE</small><span>오늘도 출근하시느라 고생하셨습니다.</span></div><div id="badge" role="button" tabindex="0" aria-label="사원증을 단말기에 찍어 입장"><canvas class="badge-art" data-logo="badge" width="24" height="24"></canvas><b>이 사원증으로 입장</b></div><div id="reader"><i></i><b></b><span>CARD READER</span></div><button id="bootStart" style="display:none" aria-hidden="true">출근</button><button id="bootMute" style="width:100%;margin-top:8px">무음으로 입장</button><p class="small" id="audioStatus" style="text-align:center">PRESS START</p><div class="credits" style="text-align:center;display:grid;gap:3px;margin-top:8px;font-size:12px;line-height:1.5;color:#e8f4f8"><span>© 2026 @MAJI CREATIVE</span><span style="font-size:10px;opacity:.85">Base: 둥근모꼴 (Jungtae Kim) · Public Domain</span><span style="font-size:10px;opacity:.85">Font: Neo둥근모 (NeoDunggeunmo Project) · SIL Open Font License 1.1</span><a href="https://github.com/neodgm/neodgm" target="_blank" rel="noopener" style="font-size:10px;color:#e8f4f8;opacity:.85">글꼴 출처 · github.com/neodgm/neodgm</a><details class="licenses" style="font-size:10px;color:#e8f4f8;text-align:left;width:100%;max-width:100%;margin-top:4px"><summary style="text-align:center;cursor:pointer;opacity:.9">오픈소스 라이선스 보기</summary><pre style="white-space:pre-wrap;word-break:break-word;max-height:180px;overflow:auto;background:#0f1a24;padding:8px;margin:6px 0 0;font:inherit;line-height:1.4">Neo둥근모 (NeoDunggeunmo) 글꼴
+Copyright (c) 2017-2021, Eunbin Jeong (Dalgona.) &lt;project-neodgm@dalgona.dev&gt;
+with Reserved Font Name &quot;Neo둥근모&quot;,
+                        &quot;Neo둥근모 Code&quot;,
+                        &quot;NeoDunggeunmo&quot;,
+                        and &quot;NeoDunggeunmo Code&quot;.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+</pre></details></div><div id="door" aria-hidden="true"><i></i><i></i></div></section><div id=home class=window><div class=bar><span>▣ 딴짓근무부 ARCADE</span><span>v0.0.17</span></div><div class="pixelhero"><canvas class="badge-art sm" data-logo="badge" width="24" height="24"></canvas><strong>딴짓근무부</strong><small>DDANZIT ARCADE</small><span>회사는 진지하게, 게임은 하찮게.</span></div><div class=notice>📢 금일의 공지사항<br>업무에 지장이 없도록 업무 중에는 이용하지 마십시오.</div><p style="font-weight:bold;margin:8px">■ SELECT GAME</p><div class=menu><button id="receiptStart"><b class=tile><canvas class=pix data-icon="receipt" width="16" height="16"></canvas></b><span>영수증 파쇄기<small>쌓인 스트레스를 갈아버리자</small><em class=ctl>PC ↓ 또는 S · 스페이스 / 모바일 아래로 밀기</em></span></button><button id="approvalStart"><b class=tile><canvas class=pix data-icon="memo" width="16" height="16"></canvas></b><span>결재 폭주<small>45초 고속 서바이벌</small><em class=ctl>PC ← → 또는 A D / 모바일 좌우 탭</em></span></button><button id="start"><b class=tile><canvas class=pix data-icon="cloud" width="16" height="16"></canvas></b><span>방귀 참기 챌린지<small>사회적 체면 유지 훈련 · 30초</small><em class=ctl>PC 스페이스 길게 누르기 / 모바일 길게 누르기</em></span></button><button id="runStart"><b class=tile><canvas class=pix data-icon="door" width="16" height="16"></canvas></b><span>칼퇴 대작전<small>정시퇴근 실전 훈련 · 30초</small><em class=ctl>PC ← → / 모바일 좌우 탭·드래그</em></span></button><button id="bedStart"><b class=tile><canvas class=pix data-icon="bed" width="16" height="16"></canvas></b><span>이불 밖은 위험해<small>수면권 사수 훈련 · 30초</small><em class=ctl>PC 목표 클릭 · Enter / 모바일 탭</em></span></button><button id="snackStart"><b class=tile><canvas class=pix data-icon="onigiri" width="16" height="16"></canvas></b><span>은밀한 사내 먹방<small>부장님 몰래 30초 간식 작전</small><em class=ctl>PC 마우스 길게 누르기 / 모바일 길게 누르기</em></span></button><button id="altStart"><b class=tile><canvas class=pix data-icon="alt" width="16" height="16"></canvas></b><span>Alt+Tab의 달인<small>부장님 몰래 창 전환 · 30초</small><em class=ctl>PC 스페이스 / 모바일 버튼 탭</em></span></button><button id="telStart"><b class=tile><canvas class=pix data-icon="tel" width="16" height="16"></canvas></b><span>전화는 네가 받아<small>담당 전화만 받고 나머지는 넘기기 · 30초</small><em class=ctl>PC 1·2·3 선택, Q 받기, W 넘기기 / 모바일 버튼 탭</em></span></button></div><p class=small id=best></p><button id=sound>🔊 사운드 ON</button></div><section id=game class=hidden><div class="bar topbar"><button class="topnav" onclick="document.getElementById('quit').click()">◀ 게임목록</button><span>사회적 체면 유지 훈련 · 5F → 1F <button class="topnav" onclick="document.getElementById('pause').click()">Ⅱ 멈춤</button></span></div><div class="dd-hud"><div class="dd-hud-box"><div class="dd-hud-l">점수</div><div class="dd-hud-v" id="score">0</div></div><div class="dd-hud-box dd-timer"><div class="dd-hud-l">남은 시간</div><div class="dd-hud-v" id="time">30.0</div></div><div class="dd-hud-box"><div class="dd-hud-l">콤보</div><div class="dd-hud-v" id="combo">0</div></div></div><div class=scene><div class=lift-light></div><div class=lift-panel aria-hidden=true><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class=lift-rail></div><div class=floor id=floor>5F</div><div id=bubble class=bubble>잠깐... 배가...</div><div class=people><img class="person side" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABRUlEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvhfQ4aDbMNuPPmB4RMWbArDtTkxxFZe/U6WpTQPIqw+INe12MDA+AAGVrTEETQgomYRXnma+4CgBQYJsxgMEmYRFMMFMILoxpMfDAwMDAwXFqQRZcCKlji8ltE3kmG5kJplEd5UxMCAPaiIDT6iLICBLct2ofB9otyoawGxBqIDjHAjJ/yRAVGlKQMDA0NGRS0KvyjCDIXft+IUCn9GRzNWc+hb4TAwMDB8PTb9PwMDA8OMG+IYilde42ZgYGBgCNf6iiGXofGSgYGBgYHbKhPFzIEviwa9BRipCFZwoaciQgBXgYczmS5fug6nYcvPE28xhgWwjGIiq42S4T4+voqijl9WG6s+dDD0I5lqbVMGBuzBRJIPbt86z4grrAcMAACms1t4rVUFGAAAAABJRU5ErkJggg=="><img id=player class=person src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABQElEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvg/UesP2YbNv8aC4RMWbArlZEUxxB49fk2WpTQPIqw+INe12MDA+AAG8suyCBowsWsaXnma+4CgBQYJsxgMEmYRFMMFMIJo/jWI0IUFaUQZkF+Whdcy+kYyLBdSsyzCm4oYGLAHFbHBR5QFMLBl2S4Uvk+UG3UtINZAdIARbuSEPzIgqjRlYGBguHVmIaoAixAq/887FK6aSTxWc+hb4TAwMDB8PTb9PwMDAwOXjjWGYvOm5wwMDAwMJ+skMeS+XTnKwMDAwMBtlYli5sCXRYPeAoxUBCu4bp3BjAN8AFeBhzOZmgZ24TTMNJB4izEsgGUUE1ltlAz38fFVFHX8stpY9aGDoR/JVGubMjBgDyaSfHD71nlGXGE9YAAAYZ9X53GvbNkAAAAASUVORK5CYII="><img class="person side" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAYAAAAIXrg4AAABSklEQVR4nGNgoDFgxCaoqmb4n1SDbt86j9UsJlINIhWg2KqqZvhfRFiIbMPevH2H4RMWbAqzTTBDaOoZrCFAENA8iLD6gFzXYgMD4wMY2NMbQtAAl+I1eOVp7gOCFhgkzGIwSJhFUIxoC968fcfw5u07ooKHgQESjDA9RFlAbYASybBcSM2yCG8qYmBgYLiwII0oMVyAoAUwsGXZLhS+T5QbdS0g1kB0gBFu5IQ/MiCqNGVgYGBImBCFwq9yiEThtx1YjsJfULAMqzn0rXAYGBgYvh6b/p+BgYFhwocvGIo37tNjYGBgYPB3uoQhVyDAw8DAwMDAbZWJYubAl0WD3gKMVAQrJdFTESGAq3TFmUzX917EIgoRW3+eeIsxLIBlFBNZbZQM9/HxVRR1/LLaWPWhg6EfyVRrmzIwYA8mknxw+9Z5RlxhPWAAAGInYlSgFkb2AAAAAElFTkSuQmCC"></div><div class=cloud id=cloud><i style="left:0px;top:0px;animation-delay:-0.0s"></i><i style="left:8px;top:7px;animation-delay:-0.13s"></i><i style="left:16px;top:14px;animation-delay:-0.26s"></i><i style="left:24px;top:0px;animation-delay:-0.39s"></i><i style="left:32px;top:7px;animation-delay:-0.52s"></i><i style="left:40px;top:14px;animation-delay:-0.65s"></i></div><div id=flash class=flash></div></div><div class=control><div class=label><span>방귀 압력</span><span id=pressureText>45%</span></div><div class=meter><div class=fill id=pressure></div></div><button class=hold id=hold>꾹 눌러 방출하기</button><div class=actions><button id=pause>Ⅱ 잠시 멈춤</button><button id=quit>퇴근하기</button></div><div class=small>사람들의 행동을 살피고 소음이 날 때 방출하세요.</div></div></section><div id="altWrap">
 <section id="altGame" class="hidden">
   <div class="bar"><button class="topnav" id="altQuit">◀ 게임목록</button><span>Alt+Tab의 달인 · 30초</span></div>
   <div class="dd-hud"><div class="dd-hud-box"><div class="dd-hud-l">점수</div><div class="dd-hud-v" id="altTScore">0</div></div><div class="dd-hud-box dd-timer"><div class="dd-hud-l">남은 시간</div><div class="dd-hud-v" id="altTTime">30.0</div></div><div class="dd-hud-box"><div class="dd-hud-l">경고</div><div class="dd-hud-v" id="altTStrike">○○</div></div></div>
